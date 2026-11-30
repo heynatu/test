@@ -1,0 +1,12 @@
+.git/
+.vercel/
+node_modules/
+dist/
+.env
+.env.*
+*.enc
+*.tinedu
+.private-data/
+reference_templates/
+demo-output/
+*.zip

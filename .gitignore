@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+reference_templates/*
+!reference_templates/README.md
+*.enc
+*.tinedu
+.private-data/
+
+demo-output/
+
+.vercel/

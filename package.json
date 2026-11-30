@@ -1,0 +1,23 @@
+{
+  "name": "tinedu-ai",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node server/local.mjs studio",
+    "dev:studio": "npm run dev",
+    "build:studio": "node scripts/build.mjs studio",
+    "build:private": "node scripts/build.mjs private",
+    "start:private": "node server/local.mjs private",
+    "dev:private": "node scripts/build.mjs && node server/local.mjs private",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "node scripts/check.mjs",
+    "typecheck": "node scripts/check.mjs",
+    "demo:export": "node scripts/generate-demo.mjs",
+    "verify:vercel": "node scripts/verify-vercel.mjs"
+  }
+}
